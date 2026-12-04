@@ -1,0 +1,7 @@
+sample_id,condition,replicate
+SRR33691047,Control,1
+SRR33691048,Control,2
+SRR33691049,Control,3
+SRR33691044,Tofersen,1
+SRR33691045,Tofersen,2
+SRR33691046,Tofersen,3

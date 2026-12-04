@@ -1,0 +1,6 @@
+data/
+reference/
+results/quants/
+*.fastq.gz
+*.sra
+.DS_Store

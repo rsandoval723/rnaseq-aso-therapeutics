@@ -1,0 +1,4 @@
+Sample	Salmon	Cutadapt	FastQC
+Cutadapt		5.2	
+FastQC			0.13.0
+Salmon	2.12.0		
